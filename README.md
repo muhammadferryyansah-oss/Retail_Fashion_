@@ -3,7 +3,7 @@
 ## Project Background
 This repository serves as a hands-on learning project focused on end-to-end data analytics within the retail and fashion commerce domain. The primary objective is to practice and demonstrate fundamental analytics workflows, ranging from raw data preprocessing and SQL querying to dimensional data modeling and interactive business intelligence dashboard design.
 
-![Retail Fashion Dashboard](images/Retail_fashion_dhasboard.png)
+retail_fashion_dataset/images/Retail_fashion_dhasboard.png
 
 ## Learning Objectives & Scope
 * **Data Cleaning & Exploratory Data Analysis (EDA):** Ingesting raw multi-table retail data, inspecting schema distributions, and handling inconsistencies using Python.
