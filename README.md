@@ -6,6 +6,7 @@ This repository serves as a hands-on learning project focused on end-to-end data
 
 ![Uploading Screenshot 2026-09-03 203418.png…]()
 
+
 ## Learning Objectives & Scope
 * **Data Cleaning & Exploratory Data Analysis (EDA):** Ingesting raw multi-table retail data, inspecting schema distributions, and handling inconsistencies using Python.
 * **SQL Query Formulation:** Writing structured queries to extract key performance indicators (KPIs), category rankings, and time-based sales metrics.
